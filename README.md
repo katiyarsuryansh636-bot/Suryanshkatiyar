@@ -1,6 +1,6 @@
 # Suryanshkatiyar
 My Personal Developer Portfolio
-# 👋 Hi, I'm Suryansh Katiyar
+#  Hi, I'm Suryansh Katiyar
 
 ### Aspiring Python Developer | Backend Development | Problem Solver
 
@@ -8,17 +8,17 @@ I'm a college student passionate about programming, software development and tec
 
 Currently, I'm learning Python development and building practical projects that solve real-world problems.
 
-### 🚀 About Me
+###  About Me
 
-- 🐍 Learning Python Programming.
-- 💻 Exploring Backend Development with Flask.
-- 🗄️ Learning SQL and Database Management.
-- 📊 Interested in Automation and Data Analytics.
-- 🔨 Currently working on SmartStock – Inventory Management System.
-- 🎯 Goal: Become a professional Python Developer.
-- 📍 Based in Lucknow, India.
+-  Learning Python Programming.
+-  Exploring Backend Development with Flask.
+-  Learning SQL and Database Management.
+-  Interested in Automation and Data Analytics.
+-  Currently working on SmartStock – Inventory Management System.
+-  Goal: Become a professional Python Developer.
+-  Based in Lucknow, India.
 
-### 🛠️ Tech Stack & Skills
+###  Tech Stack & Skills
 
 **Programming Languages**
 
@@ -40,7 +40,7 @@ Currently, I'm learning Python development and building practical projects that 
 - SQLite
 - Microsoft Excel
 
-### 📂 Featured Projects
+###  Featured Projects
 
 | Project          | Description                           | Status      |
 | ---------------- | ------------------------------------- | ----------- |
@@ -50,7 +50,7 @@ Currently, I'm learning Python development and building practical projects that 
 
 
 
-### 📫 Connect With Me
+###  Connect With Me
 
 - GitHub: [Your GitHub Profile]
 - LinkedIn: [Your LinkedIn Profile]
@@ -58,4 +58,4 @@ Currently, I'm learning Python development and building practical projects that 
 
 ---
 
-⭐ *Building, Learning and Improving Every Day.*
+ *Building, Learning and Improving Every Day.*
